@@ -1,0 +1,54 @@
+[
+  {
+    "configuration": "Fixed-800-0",
+    "method": "fixed",
+    "chunk_size": 800,
+    "chunk_overlap": 0,
+    "total_chunks": 3766,
+    "avg_chunk_length": 689.7,
+    "hit_rate_at_4": 1.0,
+    "recall_at_4": 1.0,
+    "mrr": 0.9118,
+    "avg_retrieval_latency_ms": 25.82,
+    "citation_correctness": 1.0
+  },
+  {
+    "configuration": "Recursive-500-100",
+    "method": "recursive",
+    "chunk_size": 500,
+    "chunk_overlap": 100,
+    "total_chunks": 7044,
+    "avg_chunk_length": 421.9,
+    "hit_rate_at_4": 1.0,
+    "recall_at_4": 1.0,
+    "mrr": 0.9412,
+    "avg_retrieval_latency_ms": 8.66,
+    "citation_correctness": 1.0
+  },
+  {
+    "configuration": "Recursive-800-150",
+    "method": "recursive",
+    "chunk_size": 800,
+    "chunk_overlap": 150,
+    "total_chunks": 4287,
+    "avg_chunk_length": 675.0,
+    "hit_rate_at_4": 1.0,
+    "recall_at_4": 1.0,
+    "mrr": 0.9706,
+    "avg_retrieval_latency_ms": 8.09,
+    "citation_correctness": 1.0
+  },
+  {
+    "configuration": "Recursive-1200-200",
+    "method": "recursive",
+    "chunk_size": 1200,
+    "chunk_overlap": 200,
+    "total_chunks": 2960,
+    "avg_chunk_length": 972.8,
+    "hit_rate_at_4": 1.0,
+    "recall_at_4": 1.0,
+    "mrr": 0.9608,
+    "avg_retrieval_latency_ms": 8.4,
+    "citation_correctness": 1.0
+  }
+]

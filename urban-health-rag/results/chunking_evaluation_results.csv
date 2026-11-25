@@ -1,0 +1,5 @@
+configuration,method,chunk_size,chunk_overlap,total_chunks,avg_chunk_length,hit_rate_at_4,recall_at_4,mrr,avg_retrieval_latency_ms,citation_correctness
+Fixed-800-0,fixed,800,0,3766,689.7,1.0,1.0,0.9118,25.82,1.0
+Recursive-500-100,recursive,500,100,7044,421.9,1.0,1.0,0.9412,8.66,1.0
+Recursive-800-150,recursive,800,150,4287,675.0,1.0,1.0,0.9706,8.09,1.0
+Recursive-1200-200,recursive,1200,200,2960,972.8,1.0,1.0,0.9608,8.4,1.0

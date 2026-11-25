@@ -1,0 +1,74 @@
+[
+  {
+    "id": "who_air_quality_guidelines",
+    "filename": "who_air_quality_guidelines.pdf",
+    "title": "WHO Air Quality Guidelines for Europe - Particulate Matter, Ozone and Health Effects",
+    "organization": "World Health Organization (WHO)",
+    "domain": "Air Pollution and Respiratory Health",
+    "url": "https://iris.who.int/handle/10665/107335",
+    "download_date": "2026-11-25",
+    "file_size_bytes": 864540,
+    "verified": true,
+    "status": "Verified Official Source"
+  },
+  {
+    "id": "who_dengue_prevention",
+    "filename": "who_dengue_prevention.pdf",
+    "title": "WHO Dengue Prevention and Control - Strategies and Vector Management",
+    "organization": "World Health Organization (WHO)",
+    "domain": "Vector-Borne Diseases",
+    "url": "https://iris.who.int/handle/10665/78817",
+    "download_date": "2026-11-25",
+    "file_size_bytes": 166372,
+    "verified": true,
+    "status": "Verified Official Source"
+  },
+  {
+    "id": "who_drinking_water_quality",
+    "filename": "who_drinking_water_guidelines.pdf",
+    "title": "WHO Guidelines for Drinking-Water Quality - Microbial and Chemical Safety",
+    "organization": "World Health Organization (WHO)",
+    "domain": "Water Quality and Sanitation",
+    "url": "https://iris.who.int/handle/10665/352532",
+    "download_date": "2026-11-25",
+    "file_size_bytes": 6253306,
+    "verified": true,
+    "status": "Verified Official Source"
+  },
+  {
+    "id": "who_urban_health_framework",
+    "filename": "who_urban_health_framework.pdf",
+    "title": "WHO Regional Framework for Urban Health and Primary Healthcare",
+    "organization": "World Health Organization (WHO)",
+    "domain": "Urban Public Healthcare Services",
+    "url": "https://iris.who.int/handle/10665/208620",
+    "download_date": "2026-11-25",
+    "file_size_bytes": 469690,
+    "verified": true,
+    "status": "Verified Official Source"
+  },
+  {
+    "id": "nhm_nuhm_implementation_framework",
+    "filename": "nhm_nuhm_framework.pdf",
+    "title": "National Urban Health Mission (NUHM) - Framework for Implementation",
+    "organization": "Ministry of Health and Family Welfare (MoHFW) / National Health Mission (NHM), India",
+    "domain": "Urban Public Healthcare Services",
+    "url": "https://nhm.gov.in/images/pdf/NUHM/Implementation_Framework_NUHM.pdf",
+    "download_date": "2026-11-25",
+    "file_size_bytes": 1397922,
+    "verified": true,
+    "status": "Verified Official Source"
+  },
+  {
+    "id": "unicef_child_nutrition_waterborne",
+    "filename": "unicef_urban_child_health.pdf",
+    "title": "UNICEF Guidelines on Prevention of Waterborne Diseases and Child Health in Urban Settlements",
+    "organization": "UNICEF",
+    "domain": "Maternal and Child Healthcare",
+    "url": "https://www.unicef.org/media/108501/file/State-of-the-Worlds-Children-2021-Executive-Summary.pdf",
+    "download_date": "2026-11-25",
+    "file_size_bytes": 90872,
+    "verified": true,
+    "status": "Verified Official Source"
+  }
+]
