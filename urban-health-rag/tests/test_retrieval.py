@@ -26,3 +26,20 @@ def test_multilingual_retrieval():
     hinglish_results, _ = store.search("Dengue se bachne ke precautions", top_k=3)
     assert len(hinglish_results) == 3
     assert hinglish_results[0]["similarity_score"] > 0.6
+
+def test_hit_rate_at_k():
+    from src.retrieval import hit_rate_at_k
+    retrieved = ["doc1", "doc2", "doc3", "doc4", "doc5"]
+    assert hit_rate_at_k(retrieved, ["doc3"], k=3) == 1
+    assert hit_rate_at_k(retrieved, ["doc4"], k=3) == 0
+    assert hit_rate_at_k(retrieved, ["doc4"], k=5) == 1
+    assert hit_rate_at_k(retrieved, ["doc9"], k=5) == 0
+
+def test_reciprocal_rank():
+    from src.retrieval import reciprocal_rank
+    retrieved = ["doc1", "doc2", "doc3", "doc4"]
+    assert reciprocal_rank(retrieved, ["doc1"]) == 1.0
+    assert reciprocal_rank(retrieved, ["doc2"]) == 0.5
+    assert reciprocal_rank(retrieved, ["doc3"]) == 1.0 / 3.0
+    assert reciprocal_rank(retrieved, ["doc9"]) == 0.0
+

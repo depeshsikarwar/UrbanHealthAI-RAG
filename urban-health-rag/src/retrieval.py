@@ -82,3 +82,27 @@ class FAISSVectorStore:
                 results.append(chunk)
                 
         return results, latency_sec
+
+
+def hit_rate_at_k(retrieved_ids: List[Any], relevant_ids: List[Any], k: int = 5) -> int:
+    """
+    Checks whether at least one relevant document
+    appears in the top K retrieved documents.
+    """
+    top_k = retrieved_ids[:k]
+    return int(any(doc_id in relevant_ids for doc_id in top_k))
+
+
+def reciprocal_rank(retrieved_ids: List[Any], relevant_ids: List[Any]) -> float:
+    """
+    Finds the rank of the first relevant document.
+    """
+    for rank, doc_id in enumerate(retrieved_ids, start=1):
+        if doc_id in relevant_ids:
+            return 1.0 / rank
+
+    return 0.0
+
+
+
+

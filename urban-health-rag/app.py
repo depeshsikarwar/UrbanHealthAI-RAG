@@ -422,8 +422,9 @@ elif selected_tab == "🧪 Chunking & Evaluation Lab":
     st.write("Empirical comparison of chunking strategies, character boundary analysis, and academic benchmark metrics on genuine official healthcare documents.")
 
     # Sub-tabs for lab
-    tab_exp, tab_bench, tab_viz = st.tabs([
+    tab_exp, tab_live, tab_bench, tab_viz = st.tabs([
         "📊 Chunking Configurations Benchmark", 
+        "⚡ Live Hit Rate & MRR Evaluator",
         "📋 Evaluation Questions & Safety Guard", 
         "🔍 Text Chunk & Overlap Visualizer"
     ])
@@ -456,6 +457,23 @@ elif selected_tab == "🧪 Chunking & Evaluation Lab":
             """)
         else:
             st.warning("Benchmark CSV not found. Please run scripts/evaluate.py first.")
+
+    with tab_live:
+        st.markdown("### **Live Hit Rate@K & MRR Retrieval Evaluator**")
+        st.write("Run the live evaluation directly on the active knowledge base using `hit_rate_at_k` and `reciprocal_rank`:")
+        
+        k_val = st.slider("Select K (Top-K documents to evaluate)", min_value=1, max_value=10, value=5)
+        
+        if st.button("▶️ Run Live Evaluation"):
+            from evaluation import hit_rate_evaluation
+            with st.spinner(f"Evaluating test questions at Top-{k_val}..."):
+                hit_score, mrr_score = hit_rate_evaluation(k=k_val)
+                el1, el2 = st.columns(2)
+                with el1:
+                    st.metric(f"Hit Rate@{k_val}", f"{hit_score * 100:.2f}%")
+                with el2:
+                    st.metric("Mean Reciprocal Rank (MRR)", f"{mrr_score:.4f}")
+                st.success("Evaluation completed successfully!")
 
     with tab_bench:
         st.markdown("### **Verified Evaluation Questions (21 Total)**")
